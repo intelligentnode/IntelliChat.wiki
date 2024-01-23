@@ -1,5 +1,3 @@
-# Add a new AI provider from Intellinode's AI providers list
-
 ## 1. Define the provider and its models
 
 Open `./src/lib/ai-providers.ts` and define a new list for the provider's models:
