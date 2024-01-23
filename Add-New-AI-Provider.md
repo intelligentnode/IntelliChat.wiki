@@ -113,7 +113,7 @@ export async function GET() {
 
 ## 6. Update intellinode's type declaration
 
-Since Intellinode doesn't support typescript yet and our project does, we need to update our custom type definitions, open `./intellinode.d.ts` and add the following:
+Since Intellinode doesn't support typescript yet and our project does, we need to update our custom type definitions and define add the new Model Input Class. open `./intellinode.d.ts` and add the following:
 
 ```ts
 declare module 'intellinode' {
