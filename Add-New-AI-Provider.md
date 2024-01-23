@@ -11,10 +11,10 @@ Then add the new provider to the AIProviders Object:
 ```ts
 export const AIProviders = {
   // ... previously defined providers
-  google: {
-    name: 'google' as const,
-    models: GoogleModels,
-  },
+  **google: {**
+    **name: 'google' as const,**
+    **models: GoogleModels,**
+  **},**
 };
 ```
 
